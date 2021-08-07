@@ -1,6 +1,6 @@
 History of published images
 ================
-2021-08-07 15:33:28 UTC
+2021-08-07 15:40:48 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -25,7 +25,7 @@ Click on the ID to see detailed information about each image.
 | 4.1.0 | [`rocker/shiny`](https://hub.docker.com/r/rocker/shiny)             | `rocker/shiny:latest`, `rocker/shiny:4.1.0`             | [`34d07ece331a`](https://github.com/rocker-org/rocker-versioned2/wiki/34d07ece331a) | 2021-08-07 15:11:47 |
 | 4.1.0 | [`rocker/shiny-verse`](https://hub.docker.com/r/rocker/shiny-verse) | `rocker/shiny-verse:latest`, `rocker/shiny-verse:4.1.0` | [`581167d303df`](https://github.com/rocker-org/rocker-versioned2/wiki/581167d303df) | 2021-08-07 15:13:34 |
 | 4.0.5 | [`rocker/r-ver`](https://hub.docker.com/r/rocker/r-ver)             | `rocker/r-ver:4.0.5`                                    | [`9db6f27b4780`](https://github.com/rocker-org/rocker-versioned2/wiki/9db6f27b4780) | 2021-05-22 03:58:30 |
-| 4.0.5 | [`rocker/shiny`](https://hub.docker.com/r/rocker/shiny)             | `rocker/shiny:4.0.5`                                    | [`6739cca612a1`](https://github.com/rocker-org/rocker-versioned2/wiki/6739cca612a1) | 2021-08-07 15:29:31 |
-| 4.0.5 | [`rocker/shiny-verse`](https://hub.docker.com/r/rocker/shiny-verse) | `rocker/shiny-verse:4.0.5`                              | [`ff5eb92aaf1f`](https://github.com/rocker-org/rocker-versioned2/wiki/ff5eb92aaf1f) | 2021-08-07 15:32:25 |
+| 4.0.5 | [`rocker/shiny`](https://hub.docker.com/r/rocker/shiny)             | `rocker/shiny:4.0.5`                                    | [`87e76c097d57`](https://github.com/rocker-org/rocker-versioned2/wiki/87e76c097d57) | 2021-08-07 15:37:15 |
+| 4.0.5 | [`rocker/shiny-verse`](https://hub.docker.com/r/rocker/shiny-verse) | `rocker/shiny-verse:4.0.5`                              | [`771159519443`](https://github.com/rocker-org/rocker-versioned2/wiki/771159519443) | 2021-08-07 15:39:36 |
 
 </div>
