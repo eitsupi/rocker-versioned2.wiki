@@ -1,5 +1,10 @@
-5e7b9c117599	rocker/binder	4.0.0	2021-08-08 08:26:49 +0000 UTC
-b1eec452d4bf	rocker/shiny-verse	4.0.0	2021-08-08 08:23:45 +0000 UTC
-f1249de59446	rocker/shiny	4.0.0	2021-08-08 08:21:37 +0000 UTC
+05a2e1aabfdf	rocker/ml-verse	4.0.0	2021-08-09 16:23:34 +0000 UTC
+05a2e1aabfdf	rocker/ml-verse	4.0.0-cuda10.1	2021-08-09 16:23:34 +0000 UTC
+aac097234438	rocker/ml	4.0.0	2021-08-09 16:07:57 +0000 UTC
+aac097234438	rocker/ml	4.0.0-cuda10.1	2021-08-09 16:07:57 +0000 UTC
+13b29fb88c33	rocker/r-ver	4.0.0-cuda10.1	2021-08-09 16:02:01 +0000 UTC
+6323a18552d2	rocker/binder	4.0.0	2021-08-09 15:58:45 +0000 UTC
+0f45adf864a4	rocker/shiny-verse	4.0.0	2021-08-09 15:55:07 +0000 UTC
+ac7ad513487d	rocker/shiny	4.0.0	2021-08-09 15:51:38 +0000 UTC
 eb92d8c19c80	rocker/geospatial	4.0.0	2021-06-04 04:56:38 +0000 UTC
 f77549f59f2c	rocker/r-ver	4.0.0	2021-05-12 04:47:19 +0000 UTC
