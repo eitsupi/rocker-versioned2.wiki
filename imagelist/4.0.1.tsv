@@ -1,6 +1,6 @@
 b490f3e509b9	rocker/geospatial	4.0.1	2021-06-04 03:41:10 +0000 UTC
 aacc3f083f99	rocker/ml-verse	4.0.1	2021-05-12 06:43:31 +0000 UTC
 976c6e6c8a02	rocker/ml-verse	4.0.1-cuda10.1	2021-05-12 06:43:29 +0000 UTC
-e3ff8dc91d93	rocker/ml	4.0.1	2021-05-12 06:33:07 +0000 UTC
 aa7921324721	rocker/ml	4.0.1-cuda10.1	2021-05-12 06:33:07 +0000 UTC
+e3ff8dc91d93	rocker/ml	4.0.1	2021-05-12 06:33:07 +0000 UTC
 312dd6f64f9f	rocker/r-ver	4.0.1-cuda10.1	2021-05-12 06:26:10 +0000 UTC
