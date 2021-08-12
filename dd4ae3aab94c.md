@@ -1,6 +1,6 @@
 dd4ae3aab94c
 ================
-2021-08-12 13:15:12 UTC
+2021-08-12 13:28:25 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ dd4ae3aab94c
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`94d5ea1`](https://github.com/rocker-org/rocker-versioned2/tree/94d5ea1d431b43be347c39c7eaa4dd081e8e104b).*
+[`498ed49`](https://github.com/rocker-org/rocker-versioned2/tree/498ed4901f96024ee4bc971c739decdfc215b279).*
 
 ## Image info
 

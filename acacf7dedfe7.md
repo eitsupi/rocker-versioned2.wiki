@@ -1,6 +1,6 @@
 acacf7dedfe7
 ================
-2021-08-12 10:54:43 UTC
+2021-08-12 13:27:17 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ acacf7dedfe7
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`819ee24`](https://github.com/rocker-org/rocker-versioned2/tree/819ee24a9e50d90231366e36687472bc16e5205c).*
+[`498ed49`](https://github.com/rocker-org/rocker-versioned2/tree/498ed4901f96024ee4bc971c739decdfc215b279).*
 
 ## Image info
 

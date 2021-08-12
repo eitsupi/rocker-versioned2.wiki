@@ -1,6 +1,6 @@
 a9de43fc8ff1
 ================
-2021-08-12 13:13:54 UTC
+2021-08-12 13:26:57 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ a9de43fc8ff1
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`94d5ea1`](https://github.com/rocker-org/rocker-versioned2/tree/94d5ea1d431b43be347c39c7eaa4dd081e8e104b).*
+[`498ed49`](https://github.com/rocker-org/rocker-versioned2/tree/498ed4901f96024ee4bc971c739decdfc215b279).*
 
 ## Image info
 
