@@ -12,8 +12,8 @@ eec48b721769	buildpack-deps	buster	2021-07-22 01:13:34 +0000 UTC
 b490f3e509b9	rocker/geospatial	4.0.1	2021-06-04 03:41:10 +0000 UTC
 aacc3f083f99	rocker/ml-verse	4.0.1	2021-05-12 06:43:31 +0000 UTC
 976c6e6c8a02	rocker/ml-verse	4.0.1-cuda10.1	2021-05-12 06:43:29 +0000 UTC
-e3ff8dc91d93	rocker/ml	4.0.1	2021-05-12 06:33:07 +0000 UTC
 aa7921324721	rocker/ml	4.0.1-cuda10.1	2021-05-12 06:33:07 +0000 UTC
+e3ff8dc91d93	rocker/ml	4.0.1	2021-05-12 06:33:07 +0000 UTC
 312dd6f64f9f	rocker/r-ver	4.0.1-cuda10.1	2021-05-12 06:26:10 +0000 UTC
 99e4dea4e48f	rocker/binder	4.0.1	2021-04-17 04:52:43 +0000 UTC
 cb54ec91a1c2	rocker/shiny-verse	4.0.1	2021-04-17 04:50:22 +0000 UTC
