@@ -7,7 +7,7 @@ c352893b4fa9	rocker/r-ver	4.0.2	2021-06-04 03:56:27 +0000 UTC
 6fabbbef5c20	rocker/binder	4.0.2	2021-05-12 04:36:40 +0000 UTC
 b639a82d563b	rocker/ml-verse	4.0.2	2021-04-17 04:14:34 +0000 UTC
 f71912cb192d	rocker/ml-verse	4.0.2-cuda10.1	2021-04-17 04:14:32 +0000 UTC
-d6cccf600b7c	rocker/ml	4.0.2	2021-04-17 04:03:16 +0000 UTC
 7db33037bf50	rocker/ml	4.0.2-cuda10.1	2021-04-17 04:03:16 +0000 UTC
+d6cccf600b7c	rocker/ml	4.0.2	2021-04-17 04:03:16 +0000 UTC
 056d5795d35d	rocker/r-ver	4.0.2-cuda10.1	2021-04-17 03:58:26 +0000 UTC
 267854a1e2c9	rocker/geospatial	4.0.2	2021-04-16 08:42:53 +0000 UTC
