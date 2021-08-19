@@ -1,6 +1,6 @@
 ba9acab3a1fc
 ================
-2021-08-19 09:49:47 UTC
+2021-08-19 10:42:36 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ ba9acab3a1fc
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`ffc6dcc`](https://github.com/rocker-org/rocker-versioned2/tree/ffc6dcc263511d650dad4a65b94055e6b6815ea3).*
+[`b059d02`](https://github.com/rocker-org/rocker-versioned2/tree/b059d029f72464af7b121ee1e5fe0ba95977fc29).*
 
 ## Image info
 
