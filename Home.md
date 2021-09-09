@@ -1,6 +1,6 @@
 History of published images
 ================
-2021-09-09 12:51:37 UTC
+2021-09-09 16:15:33 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`1ce4b25`](https://github.com/rocker-org/rocker-versioned2/tree/1ce4b253578f9524cb3d8b494f54282f3c848743).*
+[`6e93eb9`](https://github.com/rocker-org/rocker-versioned2/tree/6e93eb9dac83a4f8c3f042ebd30bce191eda16c7).*
 
 ## Active tagged images
 
@@ -141,9 +141,9 @@ in terms of the repositories used.
 
 <div class="kable-table">
 
-| R     | ImageName                     | RepoTags                      | ID                   | CreatedTime         |
-|:------|:------------------------------|:------------------------------|:---------------------|:--------------------|
-| 4.1.1 | rocker/geospatial (ubuntugis) | `rocker/geospatial:ubuntugis` | \[\[59d969331c9f\]\] | 2021-04-17 02:50:29 |
-| 4.1.1 | rocker/geospatial (dev-osgeo) | `rocker/geospatial:dev-osgeo` | \[\[3d936d0ed55b\]\] | 2021-04-17 01:53:21 |
+| ImageName                     | RepoTags                      | ID                   | CreatedTime         |
+|:------------------------------|:------------------------------|:---------------------|:--------------------|
+| rocker/geospatial (ubuntugis) | `rocker/geospatial:ubuntugis` | \[\[59d969331c9f\]\] | 2021-04-17 02:50:29 |
+| rocker/geospatial (dev-osgeo) | `rocker/geospatial:dev-osgeo` | \[\[3d936d0ed55b\]\] | 2021-04-17 01:53:21 |
 
 </div>
