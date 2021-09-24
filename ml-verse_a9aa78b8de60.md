@@ -1,6 +1,6 @@
 a9aa78b8de60
 ================
-2021-09-10 16:59:15 UTC
+2021-09-24 14:51:05 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,8 @@ a9aa78b8de60
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`fab4493`](https://github.com/rocker-org/rocker-versioned2/tree/fab44938ca9c54b8a83cfd68710912583e26ee7a).*
+[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+and based on the amd64 architecture image.*
 
 ## Image info
 
@@ -27,6 +28,13 @@ a9aa78b8de60
 | Env           | PATH=/usr/lib/rstudio-server/bin:/opt/venv/reticulate/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/usr/local/texlive/bin/x86\_64-linux, R\_VERSION=4.0.3, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-02-17>, TZ=Etc/UTC, CUDA\_VERSION=10.1.243, CUDA\_PKG\_VERSION=10-1=10.1.243-1, NVIDIA\_VISIBLE\_DEVICES=all, NVIDIA\_DRIVER\_CAPABILITIES=compute,utility, NVIDIA\_REQUIRE\_CUDA=cuda&gt;=10.1, brand=tesla,driver&gt;=410,driver&lt;411, CUDA\_HOME=/usr/local/cuda, LD\_LIBRARY\_PATH=:/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64:/usr/local/cuda/lib64/libnvblas.so:, NVBLAS\_CONFIG\_FILE=/etc/nvblas.conf, WORKON\_HOME=/opt/venv, PYTHON\_VENV\_PATH=/opt/venv/reticulate, PYTHON\_CONFIGURE\_OPTS=–enable-shared, RETICULATE\_AUTOCONFIGURE=0, S6\_VERSION=v2.1.0.2, RSTUDIO\_VERSION=1.4.1106, PANDOC\_VERSION=default, TENSORFLOW\_VERSION=gpu, KERAS\_VERSION=default, CTAN\_REPO=<http://www.texlive.info/tlnet-archive/2021/02/14/tlnet> |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/ml-verse@sha256:64b5e2056f22e1bb3e992cec9c76be7823dd3f2faa94a3ef24be8f3a0000c41e
+```
 
 ## Installed packages
 

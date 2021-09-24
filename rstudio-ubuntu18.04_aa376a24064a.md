@@ -1,6 +1,6 @@
 aa376a24064a
 ================
-2021-09-10 16:58:16 UTC
+2021-09-24 14:53:40 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,24 +9,30 @@ aa376a24064a
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`fab4493`](https://github.com/rocker-org/rocker-versioned2/tree/fab44938ca9c54b8a83cfd68710912583e26ee7a).*
+[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+and based on the amd64 architecture image.*
 
 ## Image info
 
 <div class="kable-table">
 
-| name          | value                                                                                                                                                                                                                                                                                                                            |
-|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:aa376a24064a913e18473405524d9824df7f0025524e0762d9a1732a5ee53e8a`                                                                                                                                                                                                                                                        |
-| RepoTags      | `rocker/rstudio:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                               |
-| RepoDigests   | `rocker/rstudio@sha256:a52656dd362ca36e8e49e3fa78d2e00d561e3346fe6bdf8f6ecf03a60980fdd2`                                                                                                                                                                                                                                         |
-| ImageSource   | NA                                                                                                                                                                                                                                                                                                                               |
-| ImageRevision | NA                                                                                                                                                                                                                                                                                                                               |
-| CreatedTime   | 2021-04-16T02:31:43.735247899Z                                                                                                                                                                                                                                                                                                   |
-| Size          | 1,956MB                                                                                                                                                                                                                                                                                                                          |
-| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC, S6\_VERSION=v1.21.7.0, RSTUDIO\_VERSION=1.3.959 |
+| name        | value                                                                                                                                                                                                                                                                                                                            |
+|:------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID     | `sha256:aa376a24064a913e18473405524d9824df7f0025524e0762d9a1732a5ee53e8a`                                                                                                                                                                                                                                                        |
+| RepoTags    | `rocker/rstudio:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                               |
+| RepoDigests | `rocker/rstudio@sha256:a52656dd362ca36e8e49e3fa78d2e00d561e3346fe6bdf8f6ecf03a60980fdd2`                                                                                                                                                                                                                                         |
+| CreatedTime | 2021-04-16T02:31:43.735247899Z                                                                                                                                                                                                                                                                                                   |
+| Size        | 1,956MB                                                                                                                                                                                                                                                                                                                          |
+| Env         | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC, S6\_VERSION=v1.21.7.0, RSTUDIO\_VERSION=1.3.959 |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/rstudio@sha256:a52656dd362ca36e8e49e3fa78d2e00d561e3346fe6bdf8f6ecf03a60980fdd2
+```
 
 ## Installed packages
 

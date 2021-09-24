@@ -1,6 +1,6 @@
 eeac5efb24f7
 ================
-2021-09-10 16:57:04 UTC
+2021-09-24 14:54:13 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,24 +9,30 @@ eeac5efb24f7
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`fab4493`](https://github.com/rocker-org/rocker-versioned2/tree/fab44938ca9c54b8a83cfd68710912583e26ee7a).*
+[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+and based on the amd64 architecture image.*
 
 ## Image info
 
 <div class="kable-table">
 
-| name          | value                                                                                                                                                                                                                                                                                                                            |
-|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:eeac5efb24f7d1594eca5a8e644292e081da75c843873f1eec84b97dae369814`                                                                                                                                                                                                                                                        |
-| RepoTags      | `rocker/tidyverse:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                             |
-| RepoDigests   | `rocker/tidyverse@sha256:c8372e4dd82564f348e3be42e89547d81e103a796d6f5a939f7a3eb09a594a17`                                                                                                                                                                                                                                       |
-| ImageSource   | NA                                                                                                                                                                                                                                                                                                                               |
-| ImageRevision | NA                                                                                                                                                                                                                                                                                                                               |
-| CreatedTime   | 2021-04-16T02:35:51.140429514Z                                                                                                                                                                                                                                                                                                   |
-| Size          | 2,475MB                                                                                                                                                                                                                                                                                                                          |
-| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC, S6\_VERSION=v1.21.7.0, RSTUDIO\_VERSION=1.3.959 |
+| name        | value                                                                                                                                                                                                                                                                                                                            |
+|:------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID     | `sha256:eeac5efb24f7d1594eca5a8e644292e081da75c843873f1eec84b97dae369814`                                                                                                                                                                                                                                                        |
+| RepoTags    | `rocker/tidyverse:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                             |
+| RepoDigests | `rocker/tidyverse@sha256:c8372e4dd82564f348e3be42e89547d81e103a796d6f5a939f7a3eb09a594a17`                                                                                                                                                                                                                                       |
+| CreatedTime | 2021-04-16T02:35:51.140429514Z                                                                                                                                                                                                                                                                                                   |
+| Size        | 2,475MB                                                                                                                                                                                                                                                                                                                          |
+| Env         | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC, S6\_VERSION=v1.21.7.0, RSTUDIO\_VERSION=1.3.959 |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/tidyverse@sha256:c8372e4dd82564f348e3be42e89547d81e103a796d6f5a939f7a3eb09a594a17
+```
 
 ## Installed packages
 

@@ -1,6 +1,6 @@
 bbc91ce4040b
 ================
-2021-09-10 16:58:50 UTC
+2021-09-24 14:53:52 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,8 @@ bbc91ce4040b
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`fab4493`](https://github.com/rocker-org/rocker-versioned2/tree/fab44938ca9c54b8a83cfd68710912583e26ee7a).*
+[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+and based on the amd64 architecture image.*
 
 ## Image info
 
@@ -27,6 +28,13 @@ bbc91ce4040b
 | Env           | PATH=/usr/local/texlive/bin/x86\_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.1, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/296>, TZ=Etc/UTC, S6\_VERSION=v2.0.0.1, RSTUDIO\_VERSION=1.3.959, CTAN\_REPO=<http://www.texlive.info/tlnet-archive/2020/06/21/tlnet> |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/verse@sha256:45cf2e21dbbe522813fec202f43489787b4a7ade71e57916491da9ce39120c58
+```
 
 ## Installed packages
 

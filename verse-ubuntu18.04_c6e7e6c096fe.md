@@ -1,6 +1,6 @@
 c6e7e6c096fe
 ================
-2021-09-10 16:57:28 UTC
+2021-09-24 14:52:33 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,24 +9,30 @@ c6e7e6c096fe
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`fab4493`](https://github.com/rocker-org/rocker-versioned2/tree/fab44938ca9c54b8a83cfd68710912583e26ee7a).*
+[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+and based on the amd64 architecture image.*
 
 ## Image info
 
 <div class="kable-table">
 
-| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:c6e7e6c096fef043b5f2f171c5787076633d69baa54ede9eb0b168efe0aaa431`                                                                                                                                                                                                                                                                                                                                                                                       |
-| RepoTags      | `rocker/verse:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| RepoDigests   | `rocker/verse@sha256:81d5344d875e9ecf8bdf146e553abfd9ad5afd3ba0d5dbd95c36645bf7b6933c`                                                                                                                                                                                                                                                                                                                                                                          |
-| ImageSource   | NA                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| ImageRevision | NA                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| CreatedTime   | 2021-04-16T02:39:00.553215832Z                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Size          | 3,409MB                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| Env           | PATH=/opt/texlive/bin/x86\_64-linux:/usr/local/texlive/bin/x86\_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC, S6\_VERSION=v1.21.7.0, RSTUDIO\_VERSION=1.3.959, CTAN\_REPO=<http://mirror.ctan.org/systems/texlive/tlnet> |
+| name        | value                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID     | `sha256:c6e7e6c096fef043b5f2f171c5787076633d69baa54ede9eb0b168efe0aaa431`                                                                                                                                                                                                                                                                                                                                                                                       |
+| RepoTags    | `rocker/verse:4.0.0-ubuntu18.04`                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| RepoDigests | `rocker/verse@sha256:81d5344d875e9ecf8bdf146e553abfd9ad5afd3ba0d5dbd95c36645bf7b6933c`                                                                                                                                                                                                                                                                                                                                                                          |
+| CreatedTime | 2021-04-16T02:39:00.553215832Z                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Size        | 3,409MB                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Env         | PATH=/opt/texlive/bin/x86\_64-linux:/usr/local/texlive/bin/x86\_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC, S6\_VERSION=v1.21.7.0, RSTUDIO\_VERSION=1.3.959, CTAN\_REPO=<http://mirror.ctan.org/systems/texlive/tlnet> |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/verse@sha256:81d5344d875e9ecf8bdf146e553abfd9ad5afd3ba0d5dbd95c36645bf7b6933c
+```
 
 ## Installed packages
 

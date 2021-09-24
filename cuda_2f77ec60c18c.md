@@ -1,6 +1,6 @@
 2f77ec60c18c
 ================
-2021-09-10 16:58:40 UTC
+2021-09-24 14:53:36 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,8 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`fab4493`](https://github.com/rocker-org/rocker-versioned2/tree/fab44938ca9c54b8a83cfd68710912583e26ee7a).*
+[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+and based on the amd64 architecture image.*
 
 ## Image info
 
@@ -27,6 +28,13 @@
 | Env           | PATH=/opt/venv/reticulate/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/cuda/bin:/usr/local/texlive/bin/x86\_64-linux, R\_VERSION=4.1.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, CUDA\_VERSION=10.1.243, CUDA\_PKG\_VERSION=10-1=10.1.243-1, NVIDIA\_VISIBLE\_DEVICES=all, NVIDIA\_DRIVER\_CAPABILITIES=compute,utility, NVIDIA\_REQUIRE\_CUDA=cuda&gt;=10.1, brand=tesla,driver&gt;=410,driver&lt;411, CUDA\_HOME=/usr/local/cuda, LD\_LIBRARY\_PATH=:/usr/local/cuda/lib64:/usr/local/cuda/extras/CUPTI/lib64:/usr/local/cuda/lib64/libnvblas.so:, NVBLAS\_CONFIG\_FILE=/etc/nvblas.conf, WORKON\_HOME=/opt/venv, PYTHON\_VENV\_PATH=/opt/venv/reticulate, PYTHON\_CONFIGURE\_OPTS=–enable-shared, RETICULATE\_AUTOCONFIGURE=0 |
 
 </div>
+
+You can install this image with a command with a RepoDigests, like the
+following:
+
+``` shell
+docker pull rocker/cuda@sha256:4c2595b53f16300b94d6f535558270691a0ed6c868b04b40a5e7426e97dc5c32
+```
 
 ## Installed packages
 
