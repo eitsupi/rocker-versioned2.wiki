@@ -1,15 +1,14 @@
 e5cb2b331cb5
 ================
-2021-10-03 15:43:46 UTC
+2021-10-03 16:00:49 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
     -   [apt packages](#apt-packages)
     -   [R packages](#r-packages)
-    -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
+[`d972708`](https://github.com/rocker-org/rocker-versioned2/tree/d9727081bd507e372b7ac3c52cedbabffce78743),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -612,5 +611,3 @@ docker pull rocker/shiny-verse@sha256:6283798851a1f3f943c0f01034a9c6e5c31920a94e
 | tcltk        | 4.0.4    |
 | tools        | 4.0.4    |
 | utils        | 4.0.4    |
-
-### Python3 pip packages

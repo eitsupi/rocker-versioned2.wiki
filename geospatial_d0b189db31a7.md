@@ -1,15 +1,14 @@
 d0b189db31a7
 ================
-2021-10-03 15:47:07 UTC
+2021-10-03 16:04:04 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
     -   [apt packages](#apt-packages)
     -   [R packages](#r-packages)
-    -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
+[`d972708`](https://github.com/rocker-org/rocker-versioned2/tree/d9727081bd507e372b7ac3c52cedbabffce78743),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -1065,5 +1064,3 @@ docker pull rocker/geospatial@sha256:3d2e10b7520fb1f60ed91b7989f2baa2e009b4904c6
 | tcltk             | 4.0.2       |
 | tools             | 4.0.2       |
 | utils             | 4.0.2       |
-
-### Python3 pip packages

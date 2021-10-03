@@ -1,15 +1,14 @@
 cf66bc0cc989
 ================
-2021-10-03 15:43:42 UTC
+2021-10-03 16:00:45 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
     -   [apt packages](#apt-packages)
     -   [R packages](#r-packages)
-    -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
+[`d972708`](https://github.com/rocker-org/rocker-versioned2/tree/d9727081bd507e372b7ac3c52cedbabffce78743),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -472,5 +471,3 @@ docker pull rocker/shiny@sha256:c80faec93eaca29a35706e830d9ed4ba8fb9a238535127a1
 | tcltk       | 4.0.5    |
 | tools       | 4.0.5    |
 | utils       | 4.0.5    |
-
-### Python3 pip packages
