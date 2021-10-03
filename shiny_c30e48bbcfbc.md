@@ -1,6 +1,6 @@
 c30e48bbcfbc
 ================
-2021-09-24 14:53:54 UTC
+2021-10-03 15:46:44 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,25 +9,21 @@ c30e48bbcfbc
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name          | value                                                                                                                                                                                                                                                                                                                                   |
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:c30e48bbcfbc043bc25ae6d49d5bc6ee51a570a16534f05b5dade8a73c743846`                                                                                                                                                                                                                                                               |
-| RepoTags      | `rocker/shiny:4.0.3`                                                                                                                                                                                                                                                                                                                    |
-| RepoDigests   | `rocker/shiny@sha256:bee67d83581d3c20610b33ff9911fa80773f934f2f282ea0540c5fbd2d7b028a`                                                                                                                                                                                                                                                  |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                       |
-| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                                |
-| CreatedTime   | 2021-08-20T02:56:02.770438909Z                                                                                                                                                                                                                                                                                                          |
-| Size          | 1,511MB                                                                                                                                                                                                                                                                                                                                 |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.3, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-02-17>, TZ=Etc/UTC, S6\_VERSION=v2.1.0.2, SHINY\_SERVER\_VERSION=latest, PANDOC\_VERSION=default |
-
-</div>
+| name          | value                                                                                                                                                                                                                                                                                                                          |
+|:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:c30e48bbcfbc043bc25ae6d49d5bc6ee51a570a16534f05b5dade8a73c743846`                                                                                                                                                                                                                                                      |
+| RepoTags      | `rocker/shiny:4.0.3`                                                                                                                                                                                                                                                                                                           |
+| RepoDigests   | `rocker/shiny@sha256:bee67d83581d3c20610b33ff9911fa80773f934f2f282ea0540c5fbd2d7b028a`                                                                                                                                                                                                                                         |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                              |
+| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                       |
+| CreatedTime   | 2021-08-20T02:56:02.770438909Z                                                                                                                                                                                                                                                                                                 |
+| Size          | 1,511MB                                                                                                                                                                                                                                                                                                                        |
+| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.3, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-02-17>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, SHINY_SERVER_VERSION=latest, PANDOC_VERSION=default |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -39,8 +35,6 @@ docker pull rocker/shiny@sha256:bee67d83581d3c20610b33ff9911fa80773f934f2f282ea0
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                      | version                           |
 |:-----------------------------|:----------------------------------|
@@ -405,11 +399,7 @@ docker pull rocker/shiny@sha256:bee67d83581d3c20610b33ff9911fa80773f934f2f282ea0
 | zlib1g                       | 1:1.2.11.dfsg-2ubuntu1.2          |
 | zlib1g-dev                   | 1:1.2.11.dfsg-2ubuntu1.2          |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package     | version  |
 |:------------|:---------|
@@ -483,7 +473,5 @@ docker pull rocker/shiny@sha256:bee67d83581d3c20610b33ff9911fa80773f934f2f282ea0
 | tcltk       | 4.0.3    |
 | tools       | 4.0.3    |
 | utils       | 4.0.3    |
-
-</div>
 
 ### Python3 pip packages

@@ -1,6 +1,6 @@
 e3e8a980ebbf
 ================
-2021-09-24 14:51:18 UTC
+2021-10-03 15:43:59 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,25 +9,21 @@ e3e8a980ebbf
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name          | value                                                                                                                                                                                                                                                     |
-|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:e3e8a980ebbfc36605fc24ba050a702552756262e66d6729eaa0d020f80d43a9`                                                                                                                                                                                 |
-| RepoTags      | `rocker/r-ver:4.0.2`                                                                                                                                                                                                                                      |
-| RepoDigests   | `rocker/r-ver@sha256:3dc412879c3eea49aedc51ed7ea5e766dc42c58f4fe08f8cfa6ace60f7a1ab58`                                                                                                                                                                    |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                         |
-| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                  |
-| CreatedTime   | 2021-08-20T02:33:28.487993979Z                                                                                                                                                                                                                            |
-| Size          | 849MB                                                                                                                                                                                                                                                     |
-| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.2, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2020-10-07>, TZ=Etc/UTC |
-
-</div>
+| name          | value                                                                                                                                                                                                                                                |
+|:--------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:e3e8a980ebbfc36605fc24ba050a702552756262e66d6729eaa0d020f80d43a9`                                                                                                                                                                            |
+| RepoTags      | `rocker/r-ver:4.0.2`                                                                                                                                                                                                                                 |
+| RepoDigests   | `rocker/r-ver@sha256:3dc412879c3eea49aedc51ed7ea5e766dc42c58f4fe08f8cfa6ace60f7a1ab58`                                                                                                                                                               |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                    |
+| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                             |
+| CreatedTime   | 2021-08-20T02:33:28.487993979Z                                                                                                                                                                                                                       |
+| Size          | 849MB                                                                                                                                                                                                                                                |
+| Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.2, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2020-10-07>, TZ=Etc/UTC |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -39,8 +35,6 @@ docker pull rocker/r-ver@sha256:3dc412879c3eea49aedc51ed7ea5e766dc42c58f4fe08f8c
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                   | version                           |
 |:--------------------------|:----------------------------------|
@@ -338,11 +332,7 @@ docker pull rocker/r-ver@sha256:3dc412879c3eea49aedc51ed7ea5e766dc42c58f4fe08f8c
 | zip                       | 3.0-11build1                      |
 | zlib1g                    | 1:1.2.11.dfsg-2ubuntu1.2          |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package    | version  |
 |:-----------|:---------|
@@ -377,7 +367,5 @@ docker pull rocker/r-ver@sha256:3dc412879c3eea49aedc51ed7ea5e766dc42c58f4fe08f8c
 | tcltk      | 4.0.2    |
 | tools      | 4.0.2    |
 | utils      | 4.0.2    |
-
-</div>
 
 ### Python3 pip packages

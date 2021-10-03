@@ -1,6 +1,6 @@
 87b0184c5e7c
 ================
-2021-09-24 14:53:42 UTC
+2021-10-03 15:46:07 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,25 +9,21 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name          | value                                                                                                                                                                                                                                                                                                                                  |
-|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:87b0184c5e7c5badd1337961716d152fd0050b4c0af6e36bf93988f0600b0c65`                                                                                                                                                                                                                                                              |
-| RepoTags      | `rocker/rstudio:4.0.3`                                                                                                                                                                                                                                                                                                                 |
-| RepoDigests   | `rocker/rstudio@sha256:c2e7ba08e4f319188896adc87718827066db8e47dc6269ee7971a97f979edeab`                                                                                                                                                                                                                                               |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                      |
-| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                               |
-| CreatedTime   | 2021-08-20T02:34:53.374051819Z                                                                                                                                                                                                                                                                                                         |
-| Size          | 1,922MB                                                                                                                                                                                                                                                                                                                                |
-| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.3, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-02-17>, TZ=Etc/UTC, S6\_VERSION=v2.1.0.2, RSTUDIO\_VERSION=1.4.1106 |
-
-</div>
+| name          | value                                                                                                                                                                                                                                                                                                                           |
+|:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:87b0184c5e7c5badd1337961716d152fd0050b4c0af6e36bf93988f0600b0c65`                                                                                                                                                                                                                                                       |
+| RepoTags      | `rocker/rstudio:4.0.3`                                                                                                                                                                                                                                                                                                          |
+| RepoDigests   | `rocker/rstudio@sha256:c2e7ba08e4f319188896adc87718827066db8e47dc6269ee7971a97f979edeab`                                                                                                                                                                                                                                        |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                               |
+| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                        |
+| CreatedTime   | 2021-08-20T02:34:53.374051819Z                                                                                                                                                                                                                                                                                                  |
+| Size          | 1,922MB                                                                                                                                                                                                                                                                                                                         |
+| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.3, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-02-17>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.4.1106 |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -39,8 +35,6 @@ docker pull rocker/rstudio@sha256:c2e7ba08e4f319188896adc87718827066db8e47dc6269
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                   | version                           |
 |:--------------------------|:----------------------------------|
@@ -375,11 +369,7 @@ docker pull rocker/rstudio@sha256:c2e7ba08e4f319188896adc87718827066db8e47dc6269
 | zip                       | 3.0-11build1                      |
 | zlib1g                    | 1:1.2.11.dfsg-2ubuntu1.2          |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package    | version |
 |:-----------|:--------|
@@ -414,7 +404,5 @@ docker pull rocker/rstudio@sha256:c2e7ba08e4f319188896adc87718827066db8e47dc6269
 | tcltk      | 4.0.3   |
 | tools      | 4.0.3   |
 | utils      | 4.0.3   |
-
-</div>
 
 ### Python3 pip packages

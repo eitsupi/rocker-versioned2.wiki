@@ -1,6 +1,6 @@
 bbdc69657837
 ================
-2021-09-24 14:51:45 UTC
+2021-10-03 15:44:26 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,25 +9,21 @@ bbdc69657837
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name          | value                                                                                                                                                                                                                                                                                                                                  |
-|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:bbdc696578371bdfffe3a9f62756f6aca02a58f38492055b89a6b419f43d274a`                                                                                                                                                                                                                                                              |
-| RepoTags      | `rocker/tidyverse:4.0`, `rocker/tidyverse:4.0.5`                                                                                                                                                                                                                                                                                       |
-| RepoDigests   | `rocker/tidyverse@sha256:e8ba581e2e5646f8bc8b7a91d6feed51822decb4353d10bee2aaeada55bded93`                                                                                                                                                                                                                                             |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                      |
-| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                               |
-| CreatedTime   | 2021-08-20T02:39:25.99316196Z                                                                                                                                                                                                                                                                                                          |
-| Size          | 2,516MB                                                                                                                                                                                                                                                                                                                                |
-| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.5, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-05-17>, TZ=Etc/UTC, S6\_VERSION=v2.1.0.2, RSTUDIO\_VERSION=1.4.1106 |
-
-</div>
+| name          | value                                                                                                                                                                                                                                                                                                                           |
+|:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:bbdc696578371bdfffe3a9f62756f6aca02a58f38492055b89a6b419f43d274a`                                                                                                                                                                                                                                                       |
+| RepoTags      | `rocker/tidyverse:4.0`, `rocker/tidyverse:4.0.5`                                                                                                                                                                                                                                                                                |
+| RepoDigests   | `rocker/tidyverse@sha256:e8ba581e2e5646f8bc8b7a91d6feed51822decb4353d10bee2aaeada55bded93`                                                                                                                                                                                                                                      |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                               |
+| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                        |
+| CreatedTime   | 2021-08-20T02:39:25.99316196Z                                                                                                                                                                                                                                                                                                   |
+| Size          | 2,516MB                                                                                                                                                                                                                                                                                                                         |
+| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.5, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-05-17>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.4.1106 |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -39,8 +35,6 @@ docker pull rocker/tidyverse@sha256:e8ba581e2e5646f8bc8b7a91d6feed51822decb4353d
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                      | version                           |
 |:-----------------------------|:----------------------------------|
@@ -456,11 +450,7 @@ docker pull rocker/tidyverse@sha256:e8ba581e2e5646f8bc8b7a91d6feed51822decb4353d
 | zlib1g                       | 1:1.2.11.dfsg-2ubuntu1.2          |
 | zlib1g-dev                   | 1:1.2.11.dfsg-2ubuntu1.2          |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package       | version  |
 |:--------------|:---------|
@@ -626,7 +616,5 @@ docker pull rocker/tidyverse@sha256:e8ba581e2e5646f8bc8b7a91d6feed51822decb4353d
 | tcltk         | 4.0.5    |
 | tools         | 4.0.5    |
 | utils         | 4.0.5    |
-
-</div>
 
 ### Python3 pip packages

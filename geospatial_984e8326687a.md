@@ -1,6 +1,6 @@
 984e8326687a
 ================
-2021-09-24 14:50:44 UTC
+2021-10-03 15:43:50 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,25 +9,21 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:984e8326687a95b745740a9e973a7390c3062ae3dc8c4793751a9e92cfd411b2`                                                                                                                                                                                                                                                                                                                                                                        |
-| RepoTags      | `rocker/geospatial:4.1.0`                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| RepoDigests   | `rocker/geospatial@sha256:a85cd535992bdeb79b166e51da0d563b4097c2b0948d4764f5d69f60c7e01de2`                                                                                                                                                                                                                                                                                                                                                      |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                |
-| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                                                                                                                                         |
-| CreatedTime   | 2021-08-20T03:08:07.460935204Z                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| Size          | 4,902MB                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86\_64-linux, R\_VERSION=4.1.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, S6\_VERSION=v2.1.0.2, RSTUDIO\_VERSION=1.4.1717, CTAN\_REPO=<http://www.texlive.info/tlnet-archive/2021/08/09/tlnet> |
-
-</div>
+| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+|:--------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:984e8326687a95b745740a9e973a7390c3062ae3dc8c4793751a9e92cfd411b2`                                                                                                                                                                                                                                                                                                                                                               |
+| RepoTags      | `rocker/geospatial:4.1.0`                                                                                                                                                                                                                                                                                                                                                                                                               |
+| RepoDigests   | `rocker/geospatial@sha256:a85cd535992bdeb79b166e51da0d563b4097c2b0948d4764f5d69f60c7e01de2`                                                                                                                                                                                                                                                                                                                                             |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                       |
+| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                                                                                                                                |
+| CreatedTime   | 2021-08-20T03:08:07.460935204Z                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Size          | 4,902MB                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.4.1717, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2021/08/09/tlnet> |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -39,8 +35,6 @@ docker pull rocker/geospatial@sha256:a85cd535992bdeb79b166e51da0d563b4097c2b0948
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                      | version                           |
 |:-----------------------------|:----------------------------------|
@@ -797,11 +791,7 @@ docker pull rocker/geospatial@sha256:a85cd535992bdeb79b166e51da0d563b4097c2b0948
 | zlib1g                       | 1:1.2.11.dfsg-2ubuntu1.2          |
 | zlib1g-dev                   | 1:1.2.11.dfsg-2ubuntu1.2          |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package           | version    |
 |:------------------|:-----------|
@@ -1092,7 +1082,5 @@ docker pull rocker/geospatial@sha256:a85cd535992bdeb79b166e51da0d563b4097c2b0948
 | tcltk             | 4.1.0      |
 | tools             | 4.1.0      |
 | utils             | 4.1.0      |
-
-</div>
 
 ### Python3 pip packages

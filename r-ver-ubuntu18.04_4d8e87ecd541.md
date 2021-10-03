@@ -1,6 +1,6 @@
 4d8e87ecd541
 ================
-2021-09-24 14:53:46 UTC
+2021-10-03 15:43:52 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,23 +9,19 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name        | value                                                                                                                                                                                                                                               |
-|:------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID     | `sha256:4d8e87ecd5413347ff4e22a68af68ba6a3705fda335e4be269272ad8041426a4`                                                                                                                                                                           |
-| RepoTags    | `rocker/r-ver:4.0.0-ubuntu18.04`                                                                                                                                                                                                                    |
-| RepoDigests | `rocker/r-ver@sha256:574380803cfa03290013c9cbf896fb54c4e49735f1bfe47c5a8b41d479996c77`                                                                                                                                                              |
-| CreatedTime | 2021-04-16T02:31:00.59479814Z                                                                                                                                                                                                                       |
-| Size        | 726MB                                                                                                                                                                                                                                               |
-| Env         | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.0, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC |
-
-</div>
+| name        | value                                                                                                                                                                                                                                          |
+|:------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID     | `sha256:4d8e87ecd5413347ff4e22a68af68ba6a3705fda335e4be269272ad8041426a4`                                                                                                                                                                      |
+| RepoTags    | `rocker/r-ver:4.0.0-ubuntu18.04`                                                                                                                                                                                                               |
+| RepoDigests | `rocker/r-ver@sha256:574380803cfa03290013c9cbf896fb54c4e49735f1bfe47c5a8b41d479996c77`                                                                                                                                                         |
+| CreatedTime | 2021-04-16T02:31:00.59479814Z                                                                                                                                                                                                                  |
+| Size        | 726MB                                                                                                                                                                                                                                          |
+| Env         | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/bionic/291>, TZ=Etc/UTC |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -37,8 +33,6 @@ docker pull rocker/r-ver@sha256:574380803cfa03290013c9cbf896fb54c4e49735f1bfe47c
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                   | version                              |
 |:--------------------------|:-------------------------------------|
@@ -336,11 +330,7 @@ docker pull rocker/r-ver@sha256:574380803cfa03290013c9cbf896fb54c4e49735f1bfe47c
 | zip                       | 3.0-11build1                         |
 | zlib1g                    | 1:1.2.11.dfsg-0ubuntu2               |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package    | version  |
 |:-----------|:---------|
@@ -375,7 +365,5 @@ docker pull rocker/r-ver@sha256:574380803cfa03290013c9cbf896fb54c4e49735f1bfe47c
 | tcltk      | 4.0.0    |
 | tools      | 4.0.0    |
 | utils      | 4.0.0    |
-
-</div>
 
 ### Python3 pip packages

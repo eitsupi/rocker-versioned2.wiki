@@ -1,6 +1,6 @@
 b0c490a6d3df
 ================
-2021-09-24 14:54:11 UTC
+2021-10-03 15:47:01 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,25 +9,21 @@ b0c490a6d3df
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`6a7e951`](https://github.com/rocker-org/rocker-versioned2/tree/6a7e951262ae61f945ca655913a861d656cae01c),
+[`56133e1`](https://github.com/rocker-org/rocker-versioned2/tree/56133e12746d818be9a74e61980caa4f2cba9b20),
 and based on the amd64 architecture image.*
 
 ## Image info
 
-<div class="kable-table">
-
-| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|:--------------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ImageID       | `sha256:b0c490a6d3df50394f7434fd158921d85c643df06b8362bf128228e5e79f4f2e`                                                                                                                                                                                                                                                                                                                                                                                          |
-| RepoTags      | `rocker/binder:4.0.2`                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| RepoDigests   | `rocker/binder@sha256:ce84bcbf79d79b328a84e9e2975f8ba7ecea791e84500df400574863c02a8c21`                                                                                                                                                                                                                                                                                                                                                                            |
-| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| CreatedTime   | 2021-08-20T03:06:22.372771634Z                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| Size          | 4,976MB                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| Env           | PATH=/usr/local/texlive/bin/x86\_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R\_VERSION=4.0.2, TERM=xterm, LC\_ALL=en\_US.UTF-8, LANG=en\_US.UTF-8, R\_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2020-10-07>, TZ=Etc/UTC, S6\_VERSION=v2.0.0.1, RSTUDIO\_VERSION=1.3.1093, CTAN\_REPO=<http://www.texlive.info/tlnet-archive/2020/10/07/tlnet>, NB\_USER=rstudio |
-
-</div>
+| name          | value                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+|:--------------|:---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ImageID       | `sha256:b0c490a6d3df50394f7434fd158921d85c643df06b8362bf128228e5e79f4f2e`                                                                                                                                                                                                                                                                                                                                                                                |
+| RepoTags      | `rocker/binder:4.0.2`                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| RepoDigests   | `rocker/binder@sha256:ce84bcbf79d79b328a84e9e2975f8ba7ecea791e84500df400574863c02a8c21`                                                                                                                                                                                                                                                                                                                                                                  |
+| ImageSource   | <https://github.com/rocker-org/rocker-versioned2>                                                                                                                                                                                                                                                                                                                                                                                                        |
+| ImageRevision | 30fca60a9241fc1e3abc8ec9f16d4639f4343f29                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| CreatedTime   | 2021-08-20T03:06:22.372771634Z                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Size          | 4,976MB                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| Env           | PATH=/usr/local/texlive/bin/x86_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.2, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2020-10-07>, TZ=Etc/UTC, S6_VERSION=v2.0.0.1, RSTUDIO_VERSION=1.3.1093, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2020/10/07/tlnet>, NB_USER=rstudio |
 
 You can install this image with a command with a RepoDigests, like the
 following:
@@ -39,8 +35,6 @@ docker pull rocker/binder@sha256:ce84bcbf79d79b328a84e9e2975f8ba7ecea791e84500df
 ## Installed packages
 
 ### apt packages
-
-<div class="kable-table">
 
 | package                      | version                           |
 |:-----------------------------|:----------------------------------|
@@ -817,11 +811,7 @@ docker pull rocker/binder@sha256:ce84bcbf79d79b328a84e9e2975f8ba7ecea791e84500df
 | zlib1g                       | 1:1.2.11.dfsg-2ubuntu1.2          |
 | zlib1g-dev                   | 1:1.2.11.dfsg-2ubuntu1.2          |
 
-</div>
-
 ### R packages
-
-<div class="kable-table">
 
 | package           | version     |
 |:------------------|:------------|
@@ -1102,11 +1092,7 @@ docker pull rocker/binder@sha256:ce84bcbf79d79b328a84e9e2975f8ba7ecea791e84500df
 | tools             | 4.0.2       |
 | utils             | 4.0.2       |
 
-</div>
-
 ### Python3 pip packages
-
-<div class="kable-table">
 
 | package                           | version     |
 |:----------------------------------|:------------|
@@ -1180,5 +1166,3 @@ docker pull rocker/binder@sha256:ce84bcbf79d79b328a84e9e2975f8ba7ecea791e84500df
 | wheel                             | 0.34.2      |
 | yarl                              | 1.6.3       |
 | zipp                              | 1.0.0       |
-
-</div>
