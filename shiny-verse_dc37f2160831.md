@@ -1,6 +1,6 @@
 dc37f2160831
 ================
-2021-10-03 16:00:37 UTC
+2021-10-12 05:05:35 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ dc37f2160831
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`d972708`](https://github.com/rocker-org/rocker-versioned2/tree/d9727081bd507e372b7ac3c52cedbabffce78743),
+[`b3bd52d`](https://github.com/rocker-org/rocker-versioned2/tree/b3bd52d9264c394e90545e6fdd543465bb7f7337),
 and based on the amd64 architecture image.*
 
 ## Image info
