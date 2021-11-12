@@ -1,6 +1,6 @@
 defd983b9443
 ================
-2021-11-09 13:19:11 UTC
+2021-11-12 13:13:47 UTC
 
 -   [Image info](#image-info)
     -   [Platforms](#platforms)
@@ -9,7 +9,7 @@ defd983b9443
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`a382d7d`](https://github.com/rocker-org/rocker-versioned2/tree/a382d7da54d907e81efd007aa2c49f36197bbb1b),
+[`67139b7`](https://github.com/rocker-org/rocker-versioned2/tree/67139b7b209927e5fcddff0d1db8aaa8bdbddd5d),
 and based on the amd64 architecture image.*
 
 ## Image info

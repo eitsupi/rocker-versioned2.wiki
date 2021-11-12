@@ -2,9 +2,9 @@
 3ab2ee21fafe	rocker/ml-verse	4.0.0-cuda10.1	2021-11-01 16:33:02 +0000 UTC
 83ea93607492	rocker/ml	4.0.0	2021-11-01 16:20:59 +0000 UTC
 83ea93607492	rocker/ml	4.0.0-cuda10.1	2021-11-01 16:20:59 +0000 UTC
+c54688aa7e21	rocker/r-ver	4.0.0-cuda10.1	2021-11-01 16:15:55 +0000 UTC
 c54688aa7e21	rocker/cuda	4.0.0	2021-11-01 16:15:55 +0000 UTC
 c54688aa7e21	rocker/cuda	4.0.0-cuda10.1	2021-11-01 16:15:55 +0000 UTC
-c54688aa7e21	rocker/r-ver	4.0.0-cuda10.1	2021-11-01 16:15:55 +0000 UTC
 c7d2c64dabc7	rocker/binder	4.0.0	2021-11-01 16:12:59 +0000 UTC
 ad43d0a9ce46	rocker/shiny-verse	4.0.0	2021-11-01 16:11:35 +0000 UTC
 e65531826109	rocker/shiny	4.0.0	2021-11-01 16:09:17 +0000 UTC
@@ -13,6 +13,7 @@ acb7bcf5f15e	rocker/geospatial	4.0.0	2021-11-01 16:06:42 +0000 UTC
 fc907e72a284	rocker/verse	4.0.0-ubuntu18.04	2021-11-01 15:58:38 +0000 UTC
 79279562d3cb	rocker/verse	4.0.0	2021-11-01 15:56:59 +0000 UTC
 973565458a15	rocker/tidyverse	4.0.0-ubuntu18.04	2021-11-01 15:54:38 +0000 UTC
+280f3c6b153e	rocker/tidyverse	4.0.0	2021-11-01 15:53:36 +0000 UTC
 f96105055c82	rocker/rstudio	4.0.0-ubuntu18.04	2021-11-01 15:51:11 +0000 UTC
 4193bac1f11e	rocker/rstudio	4.0.0	2021-11-01 15:50:32 +0000 UTC
 d10bd6c32568	rocker/r-ver	4.0.0-ubuntu18.04	2021-11-01 15:49:51 +0000 UTC
