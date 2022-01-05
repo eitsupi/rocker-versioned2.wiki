@@ -1,6 +1,6 @@
 0f28402effb0
 ================
-2022-01-05 12:47:24 UTC
+2022-01-05 13:41:30 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`e432b59`](https://github.com/rocker-org/rocker-versioned2/tree/e432b590c108d1011caa391a3a99353c1625d800),
+[`3d769a7`](https://github.com/rocker-org/rocker-versioned2/tree/3d769a772d1475ffb50afe6d0873ebfa7c3db4b6),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -26,7 +26,7 @@ and based on the amd64 architecture image.*
 | Size          | 5,871MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.2, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/latest>, TZ=Etc/UTC, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2021.09.1+372, DEFAULT_USER=rstudio, CTAN_REPO=<https://mirror.ctan.org/systems/texlive/tlnet>, QUARTO_VERSION=latest, NB_USER=rstudio |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| Cmd           | /bin/sh, -c, jupyter notebook –ip 0.0.0.0                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Cmd           | \["/bin/sh", "-c", "jupyter notebook --ip 0.0.0.0"\]                                                                                                                                                                                                                                                                                                                                                                                                                      |
 
 You can install this image with a command with a RepoDigests, like the
 following:
