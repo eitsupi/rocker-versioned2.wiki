@@ -1,6 +1,6 @@
 ba52da0e7afb
 ================
-2022-01-05 12:25:19 UTC
+2022-01-05 12:47:40 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ ba52da0e7afb
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`3d769a7`](https://github.com/rocker-org/rocker-versioned2/tree/3d769a772d1475ffb50afe6d0873ebfa7c3db4b6),
+[`e432b59`](https://github.com/rocker-org/rocker-versioned2/tree/e432b590c108d1011caa391a3a99353c1625d800),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -25,6 +25,8 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2021-11-01T19:07:14.782612539Z                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Size          | 5,345MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.1, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-10-29>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2021.09.0+351, DEFAULT_USER=rstudio, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2021/10/31/tlnet>, QUARTO_VERSION=latest, NB_USER=rstudio |
+| Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| Cmd           | /bin/sh, -c, jupyter notebook –ip 0.0.0.0                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 
 You can install this image with a command with a RepoDigests, like the
 following:

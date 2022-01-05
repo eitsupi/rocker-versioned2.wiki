@@ -1,6 +1,6 @@
 8028503fb6cf
 ================
-2022-01-05 12:26:16 UTC
+2022-01-05 12:48:50 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`3d769a7`](https://github.com/rocker-org/rocker-versioned2/tree/3d769a772d1475ffb50afe6d0873ebfa7c3db4b6),
+[`e432b59`](https://github.com/rocker-org/rocker-versioned2/tree/e432b590c108d1011caa391a3a99353c1625d800),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,8 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2021-11-01T18:34:35.722577202Z                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | Size          | 3,790MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-08-09>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.4.1717, DEFAULT_USER=rstudio, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2021/08/09/tlnet>, QUARTO_VERSION=latest |
+| Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Cmd           | /init                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 
 You can install this image with a command with a RepoDigests, like the
 following:

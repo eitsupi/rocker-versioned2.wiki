@@ -1,6 +1,6 @@
 ad43d0a9ce46
 ================
-2022-01-05 12:27:33 UTC
+2022-01-05 12:50:24 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ ad43d0a9ce46
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`3d769a7`](https://github.com/rocker-org/rocker-versioned2/tree/3d769a772d1475ffb50afe6d0873ebfa7c3db4b6),
+[`e432b59`](https://github.com/rocker-org/rocker-versioned2/tree/e432b590c108d1011caa391a3a99353c1625d800),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,8 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2021-11-01T16:11:35.47667692Z                                                                                                                                                                                                                                                                                           |
 | Size          | 1,906MB                                                                                                                                                                                                                                                                                                                 |
 | Env           | PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.0, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/291>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, SHINY_SERVER_VERSION=latest, PANDOC_VERSION=default |
+| Entrypoint    |                                                                                                                                                                                                                                                                                                                         |
+| Cmd           | /init                                                                                                                                                                                                                                                                                                                   |
 
 You can install this image with a command with a RepoDigests, like the
 following:
