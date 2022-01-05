@@ -1,6 +1,6 @@
 b419b97fbc80
 ================
-2022-01-05 12:49:38 UTC
+2022-01-05 14:30:47 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ b419b97fbc80
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`e432b59`](https://github.com/rocker-org/rocker-versioned2/tree/e432b590c108d1011caa391a3a99353c1625d800),
+[`8282501`](https://github.com/rocker-org/rocker-versioned2/tree/8282501a70494b9b57359b3de95499347eca8fd8),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -25,7 +25,7 @@ and based on the amd64 architecture image.*
 | Size          | 3,679MB                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | Env           | PATH=/usr/local/texlive/bin/x86_64-linux:/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin, R_VERSION=4.0.4, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-03-30>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=1.4.1106, DEFAULT_USER=rstudio, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2021/03/30/tlnet> |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| Cmd           | /init                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
 You can install this image with a command with a RepoDigests, like the
 following:

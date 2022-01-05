@@ -1,6 +1,6 @@
 0f28402effb0
 ================
-2022-01-05 14:07:39 UTC
+2022-01-05 14:28:59 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`74d79ff`](https://github.com/rocker-org/rocker-versioned2/tree/74d79ff45b5afd69df95b1844d09371511a6bd77),
+[`8282501`](https://github.com/rocker-org/rocker-versioned2/tree/8282501a70494b9b57359b3de95499347eca8fd8),
 and based on the amd64 architecture image.*
 
 ## Image info
