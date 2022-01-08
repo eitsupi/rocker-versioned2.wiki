@@ -14,6 +14,6 @@ dbfe57ae8837	rocker/tidyverse	4.1.0	2021-11-01 18:30:52 +0000 UTC
 29492db3cce7	rocker/rstudio	4.1.0	2021-11-01 18:27:43 +0000 UTC
 772cfaabe716	rocker/ml-verse	4.1.0-cuda11.1	2021-11-01 16:25:00 +0000 UTC
 5b8c211ac324	rocker/ml	4.1.0-cuda11.1	2021-11-01 16:00:30 +0000 UTC
-5305c1b8b492	rocker/cuda	4.1.0-cuda11.1	2021-11-01 15:55:15 +0000 UTC
 5305c1b8b492	rocker/r-ver	4.1.0-cuda11.1	2021-11-01 15:55:15 +0000 UTC
+5305c1b8b492	rocker/cuda	4.1.0-cuda11.1	2021-11-01 15:55:15 +0000 UTC
 e69a5f9e87e8	rocker/r-ver	4.1.0	2021-11-01 15:54:45 +0000 UTC
