@@ -1,6 +1,6 @@
 e69a5f9e87e8
 ================
-2022-01-08 13:57:09 UTC
+2022-01-08 14:04:42 UTC
 
 -   [Image info](#image-info)
     -   [Platforms](#platforms)
@@ -9,7 +9,7 @@ e69a5f9e87e8
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`a91874a`](https://github.com/rocker-org/rocker-versioned2/tree/a91874a1e5ca1f550936dbb9182817f8dfecb1e8),
+[`6416668`](https://github.com/rocker-org/rocker-versioned2/tree/6416668c8b155cf789943d7cdbaf9ed3f180224a),
 and based on the amd64 architecture image.*
 
 ## Image info
