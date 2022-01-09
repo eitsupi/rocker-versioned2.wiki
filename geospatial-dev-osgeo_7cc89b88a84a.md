@@ -1,6 +1,6 @@
 7cc89b88a84a
 ================
-2022-01-08 14:04:25 UTC
+2022-01-09 10:05:41 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`6416668`](https://github.com/rocker-org/rocker-versioned2/tree/6416668c8b155cf789943d7cdbaf9ed3f180224a),
+[`80fe095`](https://github.com/rocker-org/rocker-versioned2/tree/80fe0956b746eb864c5ed0652f4d072bf8a148a9),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,7 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2022-01-01T02:39:08.117087376Z                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 | Size          | 10,330MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.2, TERM=xterm, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/latest>, TZ=Etc/UTC, LANG=en_US.UTF-8, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2021.09.1+372, DEFAULT_USER=rstudio, CTAN_REPO=<https://mirror.ctan.org/systems/texlive/tlnet>, QUARTO_VERSION=latest, PROJ_VERSION=7.2.0, GDAL_VERSION=3.2.0, GEOS_VERSION=3.8.1 |
+| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 

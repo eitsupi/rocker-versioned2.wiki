@@ -1,6 +1,6 @@
 3c140c2bd3f9
 ================
-2022-01-08 14:04:55 UTC
+2022-01-09 10:06:34 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`6416668`](https://github.com/rocker-org/rocker-versioned2/tree/6416668c8b155cf789943d7cdbaf9ed3f180224a),
+[`80fe095`](https://github.com/rocker-org/rocker-versioned2/tree/80fe0956b746eb864c5ed0652f4d072bf8a148a9),
 and based on the amd64 architecture image.*
 
 ## Image info
@@ -24,6 +24,7 @@ and based on the amd64 architecture image.*
 | CreatedTime   | 2021-11-01T18:59:55.429650881Z                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 | Size          | 5,197MB                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | Env           | PATH=/usr/lib/rstudio-server/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/local/texlive/bin/x86_64-linux, R_VERSION=4.1.1, TERM=xterm, LC_ALL=en_US.UTF-8, LANG=en_US.UTF-8, R_HOME=/usr/local/lib/R, CRAN=<https://packagemanager.rstudio.com/cran/__linux__/focal/2021-10-29>, TZ=Etc/UTC, S6_VERSION=v2.1.0.2, RSTUDIO_VERSION=2021.09.0+351, DEFAULT_USER=rstudio, CTAN_REPO=<http://www.texlive.info/tlnet-archive/2021/10/31/tlnet>, QUARTO_VERSION=latest |
+| ExposedPorts  | 8787/tcp                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | Entrypoint    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Cmd           | \["/init"\]                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 
