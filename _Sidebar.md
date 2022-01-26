@@ -1,5 +1,5 @@
-# [[Home]]
+## [[Home]]
 
-# Docs
+## Docs
 
 - [[Versions]]: Description of some variables determined by the version of R.
