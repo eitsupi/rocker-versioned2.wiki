@@ -1,6 +1,6 @@
 e886c71b2c2a
 ================
-2022-01-11 10:16:17 UTC
+2022-02-10 14:12:58 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ e886c71b2c2a
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`ed040dc`](https://github.com/rocker-org/rocker-versioned2/tree/ed040dc0ed811ace36d282297331a25b8b48bfd5),
+[`788868e`](https://github.com/rocker-org/rocker-versioned2/tree/788868e2b20f6f2197431a665a9762f4d13c2f3d),
 and based on the amd64 architecture image.*
 
 ## Image info
