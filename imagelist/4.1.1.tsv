@@ -15,5 +15,5 @@ cbdecea60b68	rocker/shiny-verse	4.1.1	2021-11-01 19:05:39 +0000 UTC
 1197b1827f40	rocker/ml-verse	4.1.1-cuda11.1	2021-11-01 16:14:17 +0000 UTC
 5bcd97aeeb48	rocker/ml	4.1.1-cuda11.1	2021-11-01 15:59:46 +0000 UTC
 defd983b9443	rocker/r-ver	4.1.1	2021-11-01 15:54:17 +0000 UTC
-71978f5b9611	rocker/r-ver	4.1.1-cuda11.1	2021-11-01 15:54:04 +0000 UTC
 71978f5b9611	rocker/cuda	4.1.1-cuda11.1	2021-11-01 15:54:04 +0000 UTC
+71978f5b9611	rocker/r-ver	4.1.1-cuda11.1	2021-11-01 15:54:04 +0000 UTC

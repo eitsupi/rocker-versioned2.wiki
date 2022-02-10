@@ -14,7 +14,6 @@
 8ae0c09f87a2	rocker/ml	4.1.2-cuda10.1	2022-01-30 05:45:12 +0000 UTC
 8ae0c09f87a2	rocker/ml	cuda10.1	2022-01-30 05:45:12 +0000 UTC
 8ae0c09f87a2	rocker/ml	latest	2022-01-30 05:45:12 +0000 UTC
-96bf9452de2a	rocker/r-ver	4.1.2-cuda10.1	2022-01-30 05:40:50 +0000 UTC
 96bf9452de2a	rocker/cuda	4	2022-01-30 05:40:50 +0000 UTC
 96bf9452de2a	rocker/cuda	4-cuda10.1	2022-01-30 05:40:50 +0000 UTC
 96bf9452de2a	rocker/cuda	4.1	2022-01-30 05:40:50 +0000 UTC
@@ -23,6 +22,7 @@
 96bf9452de2a	rocker/cuda	4.1.2-cuda10.1	2022-01-30 05:40:50 +0000 UTC
 96bf9452de2a	rocker/cuda	cuda10.1	2022-01-30 05:40:50 +0000 UTC
 96bf9452de2a	rocker/cuda	latest	2022-01-30 05:40:50 +0000 UTC
+96bf9452de2a	rocker/r-ver	4.1.2-cuda10.1	2022-01-30 05:40:50 +0000 UTC
 8bb1842f1f7d	rocker/binder	4	2022-01-30 05:37:52 +0000 UTC
 8bb1842f1f7d	rocker/binder	4.1	2022-01-30 05:37:52 +0000 UTC
 8bb1842f1f7d	rocker/binder	4.1.2	2022-01-30 05:37:52 +0000 UTC
