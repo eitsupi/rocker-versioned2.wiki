@@ -1,6 +1,6 @@
 cb2456ad0c32
 ================
-2022-02-10 15:44:34 UTC
+2022-02-27 03:51:22 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ cb2456ad0c32
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`3d120ea`](https://github.com/rocker-org/rocker-versioned2/tree/3d120eaa965e8b2e92dd6c6c7e4126aeff06c7b0),
+[`9e2bb0b`](https://github.com/rocker-org/rocker-versioned2/tree/9e2bb0b0b785bbaa091c756bc0592462292eb75e),
 and based on the amd64 architecture image.*
 
 ## Image info

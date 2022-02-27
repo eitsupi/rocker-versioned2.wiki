@@ -2,9 +2,9 @@
 3ab2ee21fafe	rocker/ml-verse	4.0.0-cuda10.1	2021-11-01 16:33:02 +0000 UTC
 83ea93607492	rocker/ml	4.0.0	2021-11-01 16:20:59 +0000 UTC
 83ea93607492	rocker/ml	4.0.0-cuda10.1	2021-11-01 16:20:59 +0000 UTC
-c54688aa7e21	rocker/r-ver	4.0.0-cuda10.1	2021-11-01 16:15:55 +0000 UTC
 c54688aa7e21	rocker/cuda	4.0.0	2021-11-01 16:15:55 +0000 UTC
 c54688aa7e21	rocker/cuda	4.0.0-cuda10.1	2021-11-01 16:15:55 +0000 UTC
+c54688aa7e21	rocker/r-ver	4.0.0-cuda10.1	2021-11-01 16:15:55 +0000 UTC
 c7d2c64dabc7	rocker/binder	4.0.0	2021-11-01 16:12:59 +0000 UTC
 ad43d0a9ce46	rocker/shiny-verse	4.0.0	2021-11-01 16:11:35 +0000 UTC
 e65531826109	rocker/shiny	4.0.0	2021-11-01 16:09:17 +0000 UTC
