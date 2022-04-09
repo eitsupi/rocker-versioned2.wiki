@@ -1,7 +1,7 @@
 21d243f7b3ee	rocker/ml-verse	4.0.4-cuda11.1	2022-03-10 11:51:23 +0000 UTC
 24ceac265570	rocker/ml	4.0.4-cuda11.1	2022-03-10 11:35:11 +0000 UTC
-fccc6b3ca477	rocker/r-ver	4.0.4-cuda11.1	2022-03-10 11:25:52 +0000 UTC
 fccc6b3ca477	rocker/cuda	4.0.4-cuda11.1	2022-03-10 11:25:52 +0000 UTC
+fccc6b3ca477	rocker/r-ver	4.0.4-cuda11.1	2022-03-10 11:25:52 +0000 UTC
 66b846114aeb	rocker/ml-verse	4.0.4	2022-03-10 11:19:23 +0000 UTC
 66b846114aeb	rocker/ml-verse	4.0.4-cuda10.1	2022-03-10 11:19:23 +0000 UTC
 7cb2a475eeab	rocker/ml	4.0.4	2022-03-10 11:05:57 +0000 UTC

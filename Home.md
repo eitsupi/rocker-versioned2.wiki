@@ -1,6 +1,6 @@
 History of published images
 ================
-2022-04-09 08:33:37 UTC
+2022-04-09 10:52:40 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
@@ -10,7 +10,7 @@ wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`f3325b2`](https://github.com/rocker-org/rocker-versioned2/tree/f3325b2cf88d8899ddcb2f0945aa9f87ad150cd7).*
+[`3269666`](https://github.com/rocker-org/rocker-versioned2/tree/3269666acae614cfd8e84b36929d5e84584da5cf).*
 
 ## Active tagged images
 
@@ -34,6 +34,7 @@ Click on the ID to see detailed information about each image.
 | 4.1.3 | rocker/ml-verse           | `rocker/ml-verse:4.1.3-cuda10.1`<br/>`rocker/ml-verse:4.1-cuda10.1`<br/>`rocker/ml-verse:4-cuda10.1`<br/>`rocker/ml-verse:cuda10.1`<br/>`rocker/ml-verse:4.1.3`<br/>`rocker/ml-verse:4.1`<br/>`rocker/ml-verse:4`<br/>`rocker/ml-verse:latest`   | \[\[0a5c955cc4b7\|ml-verse_0a5c955cc4b7\]\]          | 2022-03-25 04:55:08 |
 | 4.1.3 | rocker/cuda (CUDA 11)     | `rocker/cuda:4.1.3-cuda11.1`<br/>`rocker/cuda:4.1-cuda11.1`<br/>`rocker/cuda:4-cuda11.1`<br/>`rocker/cuda:cuda11.1`<br/>`rocker/r-ver:4.1.3-cuda11.1`                                                                                            | \[\[b274c5ad00c5\|cuda11_b274c5ad00c5\]\]            | 2022-04-04 00:39:40 |
 | 4.1.3 | rocker/ml (CUDA 11)       | `rocker/ml:4.1.3-cuda11.1`<br/>`rocker/ml:4.1-cuda11.1`<br/>`rocker/ml:4-cuda11.1`<br/>`rocker/ml:cuda11.1`                                                                                                                                      | \[\[2c40777d71f1\|ml-cuda11_2c40777d71f1\]\]         | 2022-04-04 00:44:55 |
+| 4.1.3 | rocker/ml-verse (CUDA 11) | `rocker/ml-verse:4.1.3-cuda11.1`<br/>`rocker/ml-verse:4.1-cuda11.1`<br/>`rocker/ml-verse:4-cuda11.1`<br/>`rocker/ml-verse:cuda11.1`                                                                                                              | \[\[d31ec542588d\|ml-verse-cuda11_d31ec542588d\]\]   | 2022-04-02 06:26:39 |
 | 4.1.2 | rocker/r-ver              | `rocker/r-ver:4.1.2`                                                                                                                                                                                                                             | \[\[d95194b0d986\|r-ver_d95194b0d986\]\]             | 2022-03-10 10:30:43 |
 | 4.1.2 | rocker/rstudio            | `rocker/rstudio:4.1.2`                                                                                                                                                                                                                           | \[\[6c5a4c466b2e\|rstudio_6c5a4c466b2e\]\]           | 2022-03-10 13:11:46 |
 | 4.1.2 | rocker/tidyverse          | `rocker/tidyverse:4.1.2`                                                                                                                                                                                                                         | \[\[e0958817e485\|tidyverse_e0958817e485\]\]         | 2022-03-10 13:14:40 |
