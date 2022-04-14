@@ -1,6 +1,6 @@
 fccc6b3ca477
 ================
-2022-04-09 10:50:53 UTC
+2022-04-14 11:59:20 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -9,7 +9,7 @@ fccc6b3ca477
     -   [Python3 pip packages](#python3-pip-packages)
 
 *This report was generated from
-[`3269666`](https://github.com/rocker-org/rocker-versioned2/tree/3269666acae614cfd8e84b36929d5e84584da5cf),
+[`c6e84fd`](https://github.com/rocker-org/rocker-versioned2/tree/c6e84fdea3d6f3fb2d85151339593490d5e18c68),
 and based on the amd64 architecture image.*
 
 ## Image info
