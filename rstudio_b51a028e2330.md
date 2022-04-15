@@ -1,6 +1,6 @@
 b51a028e2330
 ================
-2022-04-14 11:59:31 UTC
+2022-04-15 10:59:33 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,8 +8,8 @@ b51a028e2330
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`c6e84fd`](https://github.com/rocker-org/rocker-versioned2/tree/c6e84fdea3d6f3fb2d85151339593490d5e18c68),
-and based on the amd64 architecture image.*
+[\`\`](https://github.com/rocker-org/rocker-versioned2/tree/), and based
+on the amd64 architecture image.*
 
 ## Image info
 
