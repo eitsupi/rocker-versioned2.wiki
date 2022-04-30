@@ -1,6 +1,6 @@
 f60d044ffcc2
 ================
-2022-04-15 11:01:06 UTC
+2022-04-30 04:35:22 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,8 +8,8 @@ f60d044ffcc2
     -   [R packages](#r-packages)
 
 *This report was generated from
-[\`\`](https://github.com/rocker-org/rocker-versioned2/tree/), and based
-on the amd64 architecture image.*
+[`ea6d606`](https://github.com/rocker-org/rocker-versioned2/tree/ea6d606ffee964a693a25ab6d5da82c6c01fefa5),
+and based on the amd64 architecture image.*
 
 ## Image info
 

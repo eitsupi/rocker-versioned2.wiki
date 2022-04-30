@@ -11,8 +11,12 @@ repository](https://github.com/rocker-org/rocker-versioned/blob/master/VERSIONS.
 
 ## Rules
 
--   Ubuntu version is the latest Ubuntu LTS version when that R version
-    was released.
+-   For the base image, select the latest Ubuntu LTS version that is
+    more than 90 days old at the release date of that R version.
+    -   The images for R 4.0.0 and R 4.0.1, which were released within
+        90 days of the release of Ubuntu 20.04, are based on Ubuntu
+        20.04 because the latest Ubuntu LTS was selected without setting
+        an interval at that time.
 -   CRAN date is the date of the last CRAN snapshot in the era when that
     R version was the latest.
     -   If that R version is the latest, the CRAN date will not be set
@@ -38,7 +42,8 @@ repository](https://github.com/rocker-org/rocker-versioned/blob/master/VERSIONS.
 | 4.1.0     | 2021-05-18     | 20.04 LTS      | 2021-08-09 | 1.4.1717        |
 | 4.1.1     | 2021-08-10     | 20.04 LTS      | 2021-10-29 | 2021.09.0+351   |
 | 4.1.2     | 2021-11-01     | 20.04 LTS      | 2022-03-09 | 2022.02.0+443   |
-| 4.1.3     | 2022-03-10     | 20.04 LTS      |            | 2022.02.1+461   |
+| 4.1.3     | 2022-03-10     | 20.04 LTS      | 2022-04-21 | 2022.02.2+485   |
+| 4.2.0     | 2022-04-22     | 20.04 LTS      |            | 2022.02.2+485   |
 
 *Note: This table was generated from the latest definition files in the
 source repository, so the container images that were built and pushed
