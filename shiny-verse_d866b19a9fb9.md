@@ -1,6 +1,6 @@
 d866b19a9fb9
 ================
-2022-04-30 04:36:17 UTC
+2022-05-30 13:43:52 UTC
 
 -   [Image info](#image-info)
 -   [Installed packages](#installed-packages)
@@ -8,7 +8,7 @@ d866b19a9fb9
     -   [R packages](#r-packages)
 
 *This report was generated from
-[`ea6d606`](https://github.com/rocker-org/rocker-versioned2/tree/ea6d606ffee964a693a25ab6d5da82c6c01fefa5),
+[`4f634d5`](https://github.com/rocker-org/rocker-versioned2/tree/4f634d5b9c0d58131e7b2630cab47e30e00dd095),
 and based on the amd64 architecture image.*
 
 ## Image info
