@@ -1,3 +1,7 @@
+2f1c7b2a9bec	rocker/rstudio	4.0	2022-06-23 12:32:02 +0000 UTC
+2f1c7b2a9bec	rocker/rstudio	4.0.5	2022-06-23 12:32:02 +0000 UTC
+7ccc251250ca	rocker/r-ver	4.0	2022-06-23 12:30:38 +0000 UTC
+7ccc251250ca	rocker/r-ver	4.0.5	2022-06-23 12:30:38 +0000 UTC
 56aa2b263825	rocker/ml-verse	4.0-cuda11.1	2022-04-22 10:42:12 +0000 UTC
 56aa2b263825	rocker/ml-verse	4.0.5-cuda11.1	2022-04-22 10:42:12 +0000 UTC
 3e1ac9402669	rocker/ml	4.0-cuda11.1	2022-04-22 10:29:21 +0000 UTC
@@ -13,11 +17,11 @@ cb7f260b1bdf	rocker/ml-verse	4.0.5-cuda10.1	2022-04-22 10:18:21 +0000 UTC
 9322a112fe7a	rocker/ml	4.0-cuda10.1	2022-04-22 10:05:59 +0000 UTC
 9322a112fe7a	rocker/ml	4.0.5	2022-04-22 10:05:59 +0000 UTC
 9322a112fe7a	rocker/ml	4.0.5-cuda10.1	2022-04-22 10:05:59 +0000 UTC
-1b537ea6466b	rocker/r-ver	4.0.5-cuda10.1	2022-04-22 10:02:07 +0000 UTC
 1b537ea6466b	rocker/cuda	4.0	2022-04-22 10:02:07 +0000 UTC
 1b537ea6466b	rocker/cuda	4.0-cuda10.1	2022-04-22 10:02:07 +0000 UTC
 1b537ea6466b	rocker/cuda	4.0.5	2022-04-22 10:02:07 +0000 UTC
 1b537ea6466b	rocker/cuda	4.0.5-cuda10.1	2022-04-22 10:02:07 +0000 UTC
+1b537ea6466b	rocker/r-ver	4.0.5-cuda10.1	2022-04-22 10:02:07 +0000 UTC
 a586c4bdcc3d	rocker/binder	4.0	2022-04-22 09:59:23 +0000 UTC
 a586c4bdcc3d	rocker/binder	4.0.5	2022-04-22 09:59:23 +0000 UTC
 052cc1c8f0f2	rocker/shiny-verse	4.0	2022-04-22 09:57:29 +0000 UTC
@@ -30,7 +34,3 @@ a586c4bdcc3d	rocker/binder	4.0.5	2022-04-22 09:59:23 +0000 UTC
 18304cc44e39	rocker/verse	4.0.5	2022-04-22 09:43:33 +0000 UTC
 a5efba973f9e	rocker/tidyverse	4.0	2022-04-22 09:39:44 +0000 UTC
 a5efba973f9e	rocker/tidyverse	4.0.5	2022-04-22 09:39:44 +0000 UTC
-db4709c9e5f3	rocker/rstudio	4.0	2022-04-22 09:37:06 +0000 UTC
-db4709c9e5f3	rocker/rstudio	4.0.5	2022-04-22 09:37:06 +0000 UTC
-2a28ea98e11a	rocker/r-ver	4.0	2022-04-22 09:36:01 +0000 UTC
-2a28ea98e11a	rocker/r-ver	4.0.5	2022-04-22 09:36:01 +0000 UTC
