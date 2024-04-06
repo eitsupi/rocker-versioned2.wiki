@@ -1,16 +1,16 @@
 History of published images
 ================
-2024-04-06 11:06:48 UTC
+2024-04-06 11:54:28 UTC
 
 This wiki contains information about images built from this repository
 by GitHub Actions and published to DockerHub.  
 For more general information about the Rocker Project, check out [the
-rocker-org/rocker repository’s
+rocker-org/rocker repository's
 wiki](https://github.com/rocker-org/rocker/wiki) and [the Rocker Project
 website](https://www.rocker-project.org/).
 
 *This page was generated from
-[`2ef60b7`](https://github.com/rocker-org/rocker-versioned2/tree/2ef60b79993496e79356d403cd43955bbbd74804).*
+[`1504db9`](https://github.com/rocker-org/rocker-versioned2/tree/1504db99d2c498382186424b7aa1040a9c074bb7).*
 
 ## Active tagged images
 
@@ -250,9 +250,11 @@ in terms of the repositories used.
 
 </div>
 
-\## Images no longer updatedThe following images are built from the
-repository but are no longer updated.(Definition files are not available
-for these images in current HEAD of the repository.)
+## Images no longer updated
+
+The following images are built from the repository but are no longer
+updated. (Definition files are not available for these images in current
+HEAD of the repository.)
 
 <div class="kable-table">
 
