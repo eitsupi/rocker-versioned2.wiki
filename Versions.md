@@ -11,23 +11,23 @@ repository](https://github.com/rocker-org/rocker-versioned/blob/master/VERSIONS.
 
 ## Rules
 
--   For the base image, select the latest Ubuntu LTS version that is
-    more than 90 days old at the release date of that R version.
-    -   The images for R 4.0.0 and R 4.0.1, which were released within
-        90 days of the release of Ubuntu 20.04, are based on Ubuntu
-        20.04 because the latest Ubuntu LTS was selected without setting
-        an interval at that time.
--   CRAN date is the date of the last CRAN snapshot in the era when that
-    R version was the latest.
-    -   If that R version is the latest, the CRAN date will not be set
-        and the latest packages will always be installed.
--   RStudio version is the latest stable RStudio version of the era when
-    that R version was the latest.
-    -   If a new RStudio is released when that R version is the latest,
-        the configuration will be updated to install the new RStudio.
--   CTAN date is the day before the next R version release date.
-    -   If that R version is the latest, the CTAN date will not be set
-        and the latest packages will always be installed.
+- For the base image, select the latest Ubuntu LTS version that is more
+  than 90 days old at the release date of that R version.
+  - The images for R 4.0.0 and R 4.0.1, which were released within 90
+    days of the release of Ubuntu 20.04, are based on Ubuntu 20.04
+    because the latest Ubuntu LTS was selected without setting an
+    interval at that time.
+- CRAN date is the date of the last CRAN snapshot in the era when that R
+  version was the latest.
+  - If that R version is the latest, the CRAN date will not be set and
+    the latest packages will always be installed.
+- RStudio version is the latest stable RStudio version of the era when
+  that R version was the latest.
+  - If a new RStudio is released when that R version is the latest, the
+    configuration will be updated to install the new RStudio.
+- CTAN date is the day before the next R version release date.
+  - If that R version is the latest, the CTAN date will not be set and
+    the latest packages will always be installed.
 
 ## Versions
 
@@ -44,7 +44,13 @@ repository](https://github.com/rocker-org/rocker-versioned/blob/master/VERSIONS.
 | 4.1.2     | 2021-11-01     | 20.04 LTS      | 2022-03-09 | 2022.02.0+443   |
 | 4.1.3     | 2022-03-10     | 20.04 LTS      | 2022-04-21 | 2022.02.2+485   |
 | 4.2.0     | 2022-04-22     | 20.04 LTS      | 2022-06-22 | 2022.02.3+492   |
-| 4.2.1     | 2022-06-23     | 20.04 LTS      |            | 2022.07.1+554   |
+| 4.2.1     | 2022-06-23     | 20.04 LTS      | 2022-10-28 | 2022.07.2+576   |
+| 4.2.2     | 2022-10-31     | 22.04 LTS      | 2023-03-14 | 2023.03.0+386   |
+| 4.2.3     | 2023-03-15     | 22.04 LTS      | 2023-04-20 | 2023.03.0+386   |
+| 4.3.0     | 2023-04-21     | 22.04 LTS      | 2023-06-15 | 2023.06.0+421   |
+| 4.3.1     | 2023-06-16     | 22.04 LTS      | 2023-10-30 | 2023.09.1+494   |
+| 4.3.2     | 2023-10-31     | 22.04 LTS      | 2024-02-28 | 2023.12.0+369   |
+| 4.3.3     | 2024-02-29     | 22.04 LTS      |            | 2023.12.0+369   |
 
 *Note: This table was generated from the latest definition files in the
 source repository, so the container images that were built and pushed
